@@ -1,0 +1,12 @@
+C:\VICTOR 24703\Examen Parcial\Examen Parcial\obj\Debug\Examen Parcial.vbprojAssemblyReference.cache
+C:\VICTOR 24703\Examen Parcial\Examen Parcial\obj\Debug\Examen_Parcial.Form1.resources
+C:\VICTOR 24703\Examen Parcial\Examen Parcial\obj\Debug\Examen_Parcial.Resources.resources
+C:\VICTOR 24703\Examen Parcial\Examen Parcial\obj\Debug\Examen Parcial.vbproj.GenerateResource.cache
+C:\VICTOR 24703\Examen Parcial\Examen Parcial\obj\Debug\Examen Parcial.vbproj.CoreCompileInputs.cache
+C:\VICTOR 24703\Examen Parcial\Examen Parcial\bin\Debug\Examen Parcial.exe.config
+C:\VICTOR 24703\Examen Parcial\Examen Parcial\bin\Debug\Examen Parcial.exe
+C:\VICTOR 24703\Examen Parcial\Examen Parcial\bin\Debug\Examen Parcial.pdb
+C:\VICTOR 24703\Examen Parcial\Examen Parcial\bin\Debug\Examen Parcial.xml
+C:\VICTOR 24703\Examen Parcial\Examen Parcial\obj\Debug\Examen Parcial.exe
+C:\VICTOR 24703\Examen Parcial\Examen Parcial\obj\Debug\Examen Parcial.xml
+C:\VICTOR 24703\Examen Parcial\Examen Parcial\obj\Debug\Examen Parcial.pdb
